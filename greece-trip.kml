@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Greece 21.8-3.9.2026 - Athens to Corfu</name>
+<description>Couple trip: Athens - Delphi - Meteora - Zagori - Parga - Corfu. Import into Google My Maps (New map &gt; Import). Coordinates are approximate public locations - confirm exact meeting points with operators.</description>
+<Style id="hotel"><IconStyle><color>ff8a5f1d</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-blank.png</href></Icon></IconStyle></Style>
+<Style id="history"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-blank.png</href></Icon></IconStyle></Style>
+<Style id="nature"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-blank.png</href></Icon></IconStyle></Style>
+<Style id="adventure"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/orange-blank.png</href></Icon></IconStyle></Style>
+<Style id="boat"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ltblu-blank.png</href></Icon></IconStyle></Style>
+<Style id="beach"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-blank.png</href></Icon></IconStyle></Style>
+<Style id="food"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-blank.png</href></Icon></IconStyle></Style>
+<Style id="bar"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/pink-blank.png</href></Icon></IconStyle></Style>
+<Style id="shop"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle></Style>
+<Style id="port"><IconStyle><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="route"><LineStyle><color>ff8a5f1d</color><width>4</width></LineStyle></Style>
+
+<Folder><name>Hotels</name>
+<Placemark><name>Athens hotel area - Monastiraki (21-25.8)</name><styleUrl>#hotel</styleUrl><Point><coordinates>23.7256,37.9761,0</coordinates></Point></Placemark>
+<Placemark><name>Kalambaka/Kastraki hotel (25.8)</name><styleUrl>#hotel</styleUrl><Point><coordinates>21.6197,39.7127,0</coordinates></Point></Placemark>
+<Placemark><name>Aristi - Zagori hotel (26-28.8)</name><styleUrl>#hotel</styleUrl><Point><coordinates>20.6821,39.9337,0</coordinates></Point></Placemark>
+<Placemark><name>Parga hotel (28-30.8)</name><styleUrl>#hotel</styleUrl><Point><coordinates>20.4004,39.2853,0</coordinates></Point></Placemark>
+<Placemark><name>Corfu Old Town hotel (30.8-3.9)</name><styleUrl>#hotel</styleUrl><Point><coordinates>19.9217,39.6243,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Historic sites</name>
+<Placemark><name>Acropolis (22.8 08:00, ticket hhticket.gr)</name><styleUrl>#history</styleUrl><Point><coordinates>23.7267,37.9715,0</coordinates></Point></Placemark>
+<Placemark><name>Acropolis Museum (22.8)</name><styleUrl>#history</styleUrl><Point><coordinates>23.7285,37.9685,0</coordinates></Point></Placemark>
+<Placemark><name>Ancient Agora (24.8)</name><styleUrl>#history</styleUrl><Point><coordinates>23.7220,37.9750,0</coordinates></Point></Placemark>
+<Placemark><name>Temple of Poseidon, Cape Sounion (23.8 sunset)</name><styleUrl>#history</styleUrl><Point><coordinates>24.0247,37.6503,0</coordinates></Point></Placemark>
+<Placemark><name>Delphi archaeological site (25.8)</name><styleUrl>#history</styleUrl><Point><coordinates>22.5010,38.4824,0</coordinates></Point></Placemark>
+<Placemark><name>Great Meteoron Monastery (26.8, 5 EUR cash, dress code)</name><styleUrl>#history</styleUrl><Point><coordinates>21.6206,39.7262,0</coordinates></Point></Placemark>
+<Placemark><name>Ioannina Castle and lake (26.8)</name><styleUrl>#history</styleUrl><Point><coordinates>20.8580,39.6675,0</coordinates></Point></Placemark>
+<Placemark><name>Parga Venetian Castle (28.8 sunset)</name><styleUrl>#history</styleUrl><Point><coordinates>20.3985,39.2843,0</coordinates></Point></Placemark>
+<Placemark><name>Old Fortress Corfu (30.8)</name><styleUrl>#history</styleUrl><Point><coordinates>19.9270,39.6237,0</coordinates></Point></Placemark>
+<Placemark><name>Old Perithia village (2.9, ATV route)</name><styleUrl>#history</styleUrl><Point><coordinates>19.8620,39.7830,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Nature and trails</name>
+<Placemark><name>Lycabettus Hill (24.8 sunset)</name><styleUrl>#nature</styleUrl><Point><coordinates>23.7442,37.9820,0</coordinates></Point></Placemark>
+<Placemark><name>Beloi Viewpoint - easy hike from Vradeto (27.8)</name><styleUrl>#nature</styleUrl><Point><coordinates>20.7550,39.9037,0</coordinates></Point></Placemark>
+<Placemark><name>Oxya Viewpoint (27.8)</name><styleUrl>#nature</styleUrl><Point><coordinates>20.7080,39.8830,0</coordinates></Point></Placemark>
+<Placemark><name>Vikos Gorge trailhead - Monodendri (28.8 hard hike)</name><styleUrl>#nature</styleUrl><Point><coordinates>20.7460,39.8880,0</coordinates></Point></Placemark>
+<Placemark><name>Megalo Papingo village (27.8 evening)</name><styleUrl>#nature</styleUrl><Point><coordinates>20.7160,39.9660,0</coordinates></Point></Placemark>
+<Placemark><name>Plakidas stone bridge (28.8 photo stop)</name><styleUrl>#nature</styleUrl><Point><coordinates>20.7540,39.8560,0</coordinates></Point></Placemark>
+<Placemark><name>Bella Vista viewpoint, Lakones (31.8)</name><styleUrl>#nature</styleUrl><Point><coordinates>19.7130,39.6770,0</coordinates></Point></Placemark>
+<Placemark><name>Old Fortress sunset walk (2.9 evening)</name><styleUrl>#nature</styleUrl><Point><coordinates>19.9270,39.6237,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Adventure - rafting kayak ATV</name>
+<Placemark><name>Sea kayak Sounion - Trekking Hellas (23.8 16:00)</name><styleUrl>#adventure</styleUrl><Point><coordinates>24.0100,37.6600,0</coordinates></Point></Placemark>
+<Placemark><name>Meteora e-bike sunset tour - Kalambaka office (25.8 ~19:00)</name><styleUrl>#adventure</styleUrl><Point><coordinates>21.6273,39.7043,0</coordinates></Point></Placemark>
+<Placemark><name>Voidomatis rafting base - Aristi bridge (27.8 10:00)</name><styleUrl>#adventure</styleUrl><Point><coordinates>20.6660,39.9425,0</coordinates></Point></Placemark>
+<Placemark><name>ATV pickup Corfu - Acharavi area (2.9 09:30)</name><styleUrl>#adventure</styleUrl><Point><coordinates>19.8180,39.7930,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Boats and cruises</name>
+<Placemark><name>Sivota boat rental no-license (29.8 10:00)</name><styleUrl>#boat</styleUrl><Point><coordinates>20.2438,39.4085,0</coordinates></Point></Placemark>
+<Placemark><name>Paleokastritsa boat rental 30hp (31.8 10:00)</name><styleUrl>#boat</styleUrl><Point><coordinates>19.7080,39.6710,0</coordinates></Point></Placemark>
+<Placemark><name>Paxos-Antipaxos cruise departure - Corfu port (1.9 ~08:30)</name><styleUrl>#boat</styleUrl><Point><coordinates>19.9130,39.6300,0</coordinates></Point></Placemark>
+<Placemark><name>Voutoumi Beach, Antipaxos (1.9 swim stop)</name><styleUrl>#boat</styleUrl><Point><coordinates>20.2320,39.1560,0</coordinates></Point></Placemark>
+<Placemark><name>Gaios, Paxos (1.9 free time)</name><styleUrl>#boat</styleUrl><Point><coordinates>20.1880,39.1970,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Beaches</name>
+<Placemark><name>Valtos Beach Parga (28.8)</name><styleUrl>#beach</styleUrl><Point><coordinates>20.3920,39.2870,0</coordinates></Point></Placemark>
+<Placemark><name>Bella Vraka / Blue Lagoon Sivota (29.8)</name><styleUrl>#beach</styleUrl><Point><coordinates>20.2280,39.4020,0</coordinates></Point></Placemark>
+<Placemark><name>Glyfada Beach Corfu (31.8 sunset option)</name><styleUrl>#beach</styleUrl><Point><coordinates>19.7245,39.5975,0</coordinates></Point></Placemark>
+<Placemark><name>Barbati Beach (2.9 free afternoon option)</name><styleUrl>#beach</styleUrl><Point><coordinates>19.8560,39.7460,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Restaurants</name>
+<Placemark><name>Karamanlidika tou Fani, Athens (22.8 lunch)</name><styleUrl>#food</styleUrl><Point><coordinates>23.7230,37.9800,0</coordinates></Point></Placemark>
+<Placemark><name>Liondi, Athens (22.8 dinner)</name><styleUrl>#food</styleUrl><Point><coordinates>23.7290,37.9680,0</coordinates></Point></Placemark>
+<Placemark><name>Taverna Gardenia, Kastraki (25.8 dinner)</name><styleUrl>#food</styleUrl><Point><coordinates>21.6250,39.7110,0</coordinates></Point></Placemark>
+<Placemark><name>Salvia - Aristi Mountain Resort (26.8 dinner)</name><styleUrl>#food</styleUrl><Point><coordinates>20.6821,39.9337,0</coordinates></Point></Placemark>
+<Placemark><name>Taverna Stefanos, Valtos Parga (28.8 dinner)</name><styleUrl>#food</styleUrl><Point><coordinates>20.3920,39.2870,0</coordinates></Point></Placemark>
+<Placemark><name>Rex Restaurant, Corfu (30.8 dinner)</name><styleUrl>#food</styleUrl><Point><coordinates>19.9225,39.6250,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Bars and nightclubs</name>
+<Placemark><name>A for Athens rooftop (21.8 night)</name><styleUrl>#bar</styleUrl><Point><coordinates>23.7250,37.9765,0</coordinates></Point></Placemark>
+<Placemark><name>360 Cocktail Bar (22.8 night)</name><styleUrl>#bar</styleUrl><Point><coordinates>23.7258,37.9760,0</coordinates></Point></Placemark>
+<Placemark><name>The Clumsies (24.8 pre-club)</name><styleUrl>#bar</styleUrl><Point><coordinates>23.7300,37.9790,0</coordinates></Point></Placemark>
+<Placemark><name>Bolivar Beach Bar, Alimos (23.8/24.8 night - taxi only)</name><styleUrl>#bar</styleUrl><Point><coordinates>23.7080,37.9105,0</coordinates></Point></Placemark>
+<Placemark><name>Mikro Cafe, Corfu (30.8 night)</name><styleUrl>#bar</styleUrl><Point><coordinates>19.9200,39.6250,0</coordinates></Point></Placemark>
+<Placemark><name>54 Dreamy Nights, Corfu (1.9 main club night)</name><styleUrl>#bar</styleUrl><Point><coordinates>19.9180,39.6290,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Ports airports fuel</name>
+<Placemark><name>Athens Airport ATH (21.8 arrival 18:00)</name><styleUrl>#port</styleUrl><Point><coordinates>23.9445,37.9364,0</coordinates></Point></Placemark>
+<Placemark><name>Car pickup - central Athens (25.8 09:30)</name><styleUrl>#port</styleUrl><Point><coordinates>23.7275,37.9838,0</coordinates></Point></Placemark>
+<Placemark><name>Igoumenitsa Port - car return + ferry (30.8)</name><styleUrl>#port</styleUrl><Point><coordinates>20.2620,39.5060,0</coordinates></Point></Placemark>
+<Placemark><name>Corfu Port - ferry arrival (30.8)</name><styleUrl>#port</styleUrl><Point><coordinates>19.9130,39.6300,0</coordinates></Point></Placemark>
+<Placemark><name>Fuel stop before Igoumenitsa (30.8, full-to-full)</name><styleUrl>#port</styleUrl><Point><coordinates>20.2700,39.5000,0</coordinates></Point></Placemark>
+<Placemark><name>Corfu Airport CFU - DEPARTURE 19:45, arrive 16:30 (EES queues)</name><styleUrl>#port</styleUrl><Point><coordinates>19.9117,39.6019,0</coordinates></Point></Placemark>
+</Folder>
+
+
+<Folder><name>Shopping</name>
+<Placemark><name>Ermou Street (22.8 16:30) - Mon-Sat only</name><styleUrl>#shop</styleUrl><Point><coordinates>23.7290,37.9770,0</coordinates></Point></Placemark>
+<Placemark><name>Monastiraki Flea Market, Avissynias Sq (23.8 09:00) - SUNDAY ONLY 08:00-15:00</name><styleUrl>#shop</styleUrl><Point><coordinates>23.7238,37.9765,0</coordinates></Point></Placemark>
+<Placemark><name>McArthurGlen Designer Outlet, Spata (24.8 11:30) - closed Sundays</name><styleUrl>#shop</styleUrl><Point><coordinates>23.9130,37.9840,0</coordinates></Point></Placemark>
+<Placemark><name>Smart Park, Spata (24.8 16:00) - open Sundays May-Oct</name><styleUrl>#shop</styleUrl><Point><coordinates>23.9250,37.9760,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Last day 3.9 - flight 19:45</name>
+<Placemark><name>Achilleion Palace (10:00, EUR7)</name><styleUrl>#history</styleUrl><Point><coordinates>19.9200,39.5636,0</coordinates></Point></Placemark>
+<Placemark><name>Benitses old harbour - last lunch (12:00)</name><styleUrl>#food</styleUrl><Point><coordinates>19.9110,39.5430,0</coordinates></Point></Placemark>
+<Placemark><name>Kanoni / Mouse Island (14:00) - 5 min from airport</name><styleUrl>#nature</styleUrl><Point><coordinates>19.9210,39.5860,0</coordinates></Point></Placemark>
+</Folder>
+
+<Folder><name>Driving routes by day</name>
+<Placemark><name>Day 25.8: Athens - Delphi - Kalambaka</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>23.7275,37.9838,0 22.5010,38.4824,0 22.5860,38.4790,0 21.6273,39.7043,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 26.8: Kalambaka - Metsovo - Ioannina - Aristi</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>21.6273,39.7043,0 21.1830,39.7700,0 20.8537,39.6650,0 20.6821,39.9337,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 27.8: Aristi - rafting - Vradeto - Papingo loop</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>20.6821,39.9337,0 20.6660,39.9425,0 20.7550,39.9037,0 20.7160,39.9660,0 20.6821,39.9337,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 28.8: Aristi - Monodendri - Parga</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>20.6821,39.9337,0 20.7460,39.8880,0 20.8537,39.6650,0 20.4004,39.2853,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 29.8: Parga - Sivota - Parga</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>20.4004,39.2853,0 20.2438,39.4085,0 20.4004,39.2853,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 30.8: Parga - Igoumenitsa - ferry - Corfu</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>20.4004,39.2853,0 20.2620,39.5060,0 19.9130,39.6300,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 31.8: Corfu Town - Paleokastritsa - Lakones - Glyfada loop</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>19.9217,39.6243,0 19.7080,39.6710,0 19.7130,39.6770,0 19.7245,39.5975,0 19.9217,39.6243,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 2.9: Corfu Town - Acharavi - Old Perithia - Kassiopi loop (ATV)</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>19.9217,39.6243,0 19.8180,39.7930,0 19.8620,39.7830,0 19.9235,39.7885,0 19.9217,39.6243,0</coordinates></LineString></Placemark>
+<Placemark><name>Day 3.9: Corfu Town - Achilleion - Benitses - Kanoni - Airport</name><styleUrl>#route</styleUrl><LineString><tessellate>1</tessellate><coordinates>19.9217,39.6243,0 19.9200,39.5636,0 19.9110,39.5430,0 19.9210,39.5860,0 19.9117,39.6019,0</coordinates></LineString></Placemark>
+</Folder>
+</Document>
+</kml>
